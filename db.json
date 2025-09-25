@@ -1,0 +1,84 @@
+{
+  "submissions": [
+    {
+      "id": "1",
+      "name": "Maria Gonzalez",
+      "area": "Rural Kenya",
+      "challenge": "Seasonal water shortages during dry months",
+      "solution": "Rainwater harvesting and storage systems"
+    },
+    {
+      "id": "2",
+      "name": "David Kimani",
+      "area": "Nairobi Urban",
+      "challenge": "Water pollution from industrial waste",
+      "solution": "Community water purification plants"
+    },
+    {
+      "id": "0868",
+      "name": "Abigael",
+      "area": "naman",
+      "challenge": "dry wells",
+      "solution": "more construction of water points"
+    },
+    {
+      "id": "2bbf",
+      "name": "maina",
+      "area": "nairobi",
+      "challenge": "dry rivers",
+      "solution": "construct dams",
+      "timestamp": "2025-09-24T20:17:50.232Z"
+    },
+    {
+      "id": "5",
+      "name": "Amina",
+      "area": "somalia",
+      "challenge": "dry boreholes",
+      "solution": "water points constructions\n",
+      "timestamp": "2025-09-24T20:51:07.645Z"
+    },
+    {
+      "id": "6",
+      "name": "isaac",
+      "area": "ngong",
+      "challenge": "insufficient water supply",
+      "solution": "increment of water tanks",
+      "timestamp": "2025-09-25T05:24:23.825Z"
+    },
+    {
+      "id": "7",
+      "name": "Nekesa ",
+      "area": "ngong",
+      "challenge": "dry rivers",
+      "solution": "constructions of dams"
+    },
+    {
+      "id": "8",
+      "name": "Abigael",
+      "area": "somalia",
+      "challenge": "lack of sufficient water pooints",
+      "solution": "construct more water points"
+    },
+    {
+      "id": "2",
+      "name": "Serendy",
+      "area": "nkkkkkkk",
+      "challenge": "jkfn3k",
+      "solution": "kn3k2m"
+    },
+    {
+      "id": "10",
+      "name": "Abigael Seenoi",
+      "area": "somalia",
+      "challenge": "dry rivers",
+      "solution": "constructions of dams"
+    },
+    {
+      "id": 11,
+      "name": "kimani ",
+      "area": "murangga",
+      "challenge": "dry rivers",
+      "solution": "construction of dams"
+    }
+  ]
+}
